@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /_posts/
+
+Sitemap: https://travelingcalifornian.com/sitemap.xml
