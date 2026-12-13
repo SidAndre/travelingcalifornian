@@ -1427,3 +1427,4 @@
   .rel-card span { padding: var(--space-3); }
   .rel-btn { width: 100%; text-align: center; }
 }
+.hero-stat-num .yt-sub-count, .about-stat-num .yt-sub-count { font-size: inherit; color: inherit; }
