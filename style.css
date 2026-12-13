@@ -1373,3 +1373,58 @@
   background: var(--color-secondary-hover);
   transform: translateY(-1px);
 }
+
+/* ========================================
+   EASE-OF-USE UPDATE (Dec 2026)
+   ======================================== */
+/* Hero: photo on the right on wide screens, above the text on phones */
+@media (min-width: 769px) {
+  .hero-bg { left: 46%; }
+  .hero-bg img { object-position: 45% 30%; }
+  .hero-overlay { background: linear-gradient(90deg, var(--color-bg) 0%, var(--color-bg) 46%, rgba(255,251,245,0) 56%); }
+  [data-theme='dark'] .hero-overlay { background: linear-gradient(90deg, var(--color-bg) 0%, var(--color-bg) 46%, rgba(26,18,8,0) 56%); }
+  .hero-content { padding-right: 56%; }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+  .hero-content { padding-right: 50%; }
+  .hero-stats { gap: var(--space-5); }
+}
+@media (max-width: 768px) {
+  .hero { flex-direction: column; min-height: auto; align-items: stretch; }
+  .hero-bg { position: relative; inset: auto; width: 100%; height: 62vw; max-height: 420px; }
+  .hero-bg img { object-position: center 35%; }
+  .hero-overlay { display: none; }
+  .hero-content { padding-top: var(--space-6); padding-bottom: var(--space-8); }
+  .hero-stats { margin-top: var(--space-6); padding-top: var(--space-5); }
+}
+/* Place chips on the homepage */
+.place-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; margin-bottom: var(--space-8); }
+.place-chip { display: inline-block; padding: 0.45rem 1rem; border-radius: var(--radius-full); border: 1.5px solid var(--color-border); background: var(--color-surface); color: var(--color-text); font-weight: 600; font-size: var(--text-sm); text-decoration: none; transition: all .2s; }
+.place-chip:hover { border-color: var(--color-primary); color: var(--color-primary); }
+/* Small Jeep band */
+.jeep-band { padding: var(--space-6) var(--space-6); border-top: 1px solid var(--color-divider); border-bottom: 1px solid var(--color-divider); background: var(--color-surface); }
+.jeep-band-inner { max-width: var(--content-wide); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.jeep-band p { margin: 0; color: var(--color-text-muted); }
+.jeep-band strong { color: var(--color-text); }
+/* Related posts at the end of each post */
+.rel-wrap { padding: var(--space-10) var(--space-6) var(--space-12); background: var(--color-surface); border-top: 1px solid var(--color-divider); }
+.rel-inner { max-width: 1000px; margin-inline: auto; }
+.rel-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
+.rel-head h2 { font-family: var(--font-display); font-size: var(--text-xl); margin: 0; }
+.rel-head a { color: var(--color-primary); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
+.rel-card { display: block; text-decoration: none; color: var(--color-text); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--color-border); background: var(--color-bg); transition: transform .2s; }
+.rel-card:hover { transform: translateY(-3px); }
+.rel-card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.rel-card span { display: block; padding: var(--space-3) var(--space-4) var(--space-4); font-weight: 700; line-height: 1.35; font-size: var(--text-sm); }
+.rel-cta { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.rel-btn { display: inline-block; padding: 0.75rem 1.25rem; border-radius: var(--radius-full); border: 1.5px solid var(--color-primary); color: var(--color-primary); font-weight: 700; text-decoration: none; }
+.rel-btn.rel-yt { background: var(--color-primary); color: #fff; }
+@media (max-width: 768px) {
+  .rel-grid { grid-template-columns: 1fr; }
+  .rel-card { display: flex; align-items: center; }
+  .rel-card img { width: 120px; height: 80px; flex-shrink: 0; }
+  .rel-card span { padding: var(--space-3); }
+  .rel-btn { width: 100%; text-align: center; }
+}
+.hero-stat-num .yt-sub-count, .about-stat-num .yt-sub-count { font-size: inherit; color: inherit; }
