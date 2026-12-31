@@ -17,7 +17,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Bantayan Island, Cebu: A Family Guide to a Quiet Island Paradise", "description": "Bantayan Island guide: getting there from Cebu City via Hagnaya, the best Santa Fe beaches, the 1580 church, island hopping and when to visit with kids.", "image": ["https://travelingcalifornian.com/assets/blog-images/bantayan-philippines-og.jpg"], "datePublished": "2018-12-27", "author": {"@type": "Person", "name": "Sid Somoza", "url": "https://travelingcalifornian.com/about"}, "publisher": {"@type": "Organization", "name": "Traveling Californian", "logo": {"@type": "ImageObject", "url": "https://travelingcalifornian.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://travelingcalifornian.com/posts/bantayan-island-hidden-paradise-philippines", "keywords": "Bantayan Island, Bantayan Island Cebu, things to do in Bantayan Island, best beaches in Bantayan Island, Santa Fe Bantayan Island, Bantayan Island hopping, Bantayan Island travel guide", "dateModified": "2026-12-12"}, {"@type": "VideoObject", "name": "Uncovering the Secrets of Bantayan Island - A True Philippine Paradise", "description": "Bantayan Island guide: getting there from Cebu City via Hagnaya, the best Santa Fe beaches, the 1580 church, island hopping and when to visit with kids.", "thumbnailUrl": "https://i.ytimg.com/vi/H3H60rcNRzE/hqdefault.jpg", "uploadDate": "2023-02-06", "embedUrl": "https://www.youtube.com/embed/H3H60rcNRzE"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Bantayan Island, Cebu: A Family Guide to a Quiet Island Paradise", "description": "Bantayan Island guide: getting there from Cebu City via Hagnaya, the best Santa Fe beaches, the 1580 church, island hopping and when to visit with kids.", "image": ["https://travelingcalifornian.com/assets/blog-images/bantayan-philippines-og.jpg"], "datePublished": "2018-12-27", "author": {"@type": "Person", "name": "Sid Somoza", "url": "https://travelingcalifornian.com/about"}, "publisher": {"@type": "Organization", "name": "Traveling Californian", "logo": {"@type": "ImageObject", "url": "https://travelingcalifornian.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://travelingcalifornian.com/posts/bantayan-island-hidden-paradise-philippines", "keywords": "Bantayan Island, Bantayan Island Cebu, things to do in Bantayan Island, best beaches in Bantayan Island, Santa Fe Bantayan Island, Bantayan Island hopping, Bantayan Island travel guide", "dateModified": "2026-12-31"}, {"@type": "VideoObject", "name": "Uncovering the Secrets of Bantayan Island - A True Philippine Paradise", "description": "Bantayan Island guide: getting there from Cebu City via Hagnaya, the best Santa Fe beaches, the 1580 church, island hopping and when to visit with kids.", "thumbnailUrl": "https://i.ytimg.com/vi/H3H60rcNRzE/hqdefault.jpg", "uploadDate": "2023-02-06", "embedUrl": "https://www.youtube.com/embed/H3H60rcNRzE"}, {"@type": "VideoObject", "name": "Our Philippines trip: Cebu, Bantayan and Camiguin", "description": "A family from California visits Cebu, Bantayan Island and Camiguin in the Philippines.", "thumbnailUrl": "https://i.ytimg.com/vi/ywN7BCsNWNE/hqdefault.jpg", "uploadDate": "2023-03-14", "embedUrl": "https://www.youtube.com/embed/ywN7BCsNWNE"}]}</script>
 
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -292,6 +292,23 @@
     .post-hero-content { padding: 0 var(--space-4) var(--space-8); }
     .post-article-outer { padding: var(--space-8) var(--space-4); }
   }
+
+  /* photo + table */
+  .day-table-wrap { margin:1.5em 0 2em; }
+  .day-table { width:100%; border-collapse:collapse; font-size:1rem; line-height:1.5; }
+  .day-table th { text-align:left; font-size:0.8rem; font-weight:700; color:#0A7EA8; padding:8px 12px; border-bottom:2px solid #0A7EA8; }
+  .day-table td { padding:12px; border-bottom:1px solid var(--color-divider); vertical-align:top; }
+  .day-table td:first-child { white-space:nowrap; font-weight:700; }
+  .post-photo { margin:1.8em 0; }
+  .post-photo img { width:100%; height:auto; display:block; border-radius:12px; }
+  .post-photo figcaption { text-align:center; font-size:0.9rem; color:var(--color-text-muted); margin-top:8px; }
+  @media (max-width: 640px) {
+    .day-table thead { display:none; }
+    .day-table, .day-table tbody, .day-table tr, .day-table td { display:block; width:100%; }
+    .day-table tr { border:1px solid var(--color-divider); border-radius:12px; padding:12px 14px; margin-bottom:12px; }
+    .day-table td { border:0; padding:3px 0; }
+    .day-table td:not(:first-child)::before { content:attr(data-l) ": "; font-weight:700; }
+  }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8924832797393378"
      crossorigin="anonymous"></script>
@@ -362,7 +379,7 @@
     <div class="post-hero-content">
       <div class="post-hero-badge">Destination Guide · Cebu, Philippines</div>
       <h1 class="post-hero-title">Bantayan Island, Cebu: A Family Guide to a Quiet Island Paradise</h1>
-      <div class="post-hero-meta">By Sid Somoza &nbsp;·&nbsp; December 27, 2018 &nbsp;·&nbsp; Updated December 12, 2026</div>
+      <div class="post-hero-meta">By Sid Somoza &nbsp;·&nbsp; December 27, 2018 &nbsp;·&nbsp; Updated December 31, 2026</div>
     </div>
   </section>
 
@@ -386,10 +403,25 @@
       <!-- Content -->
       <div class="post-content">
 <p><strong>Quick answer:</strong> Bantayan Island is a flat, coconut-palm island off the northern tip of Cebu, reached by a bus or car ride to Hagnaya Port and a ferry of about 90 minutes to Santa Fe. Go for the white-sand beaches around Santa Fe, the 1580-founded church in Bantayan town, a mangrove walk and an island-hopping trip, and plan around the dry season from December to May.</p>
-<p>Bantayan Island is the kind of place where the main activity is slowing down. When we first wrote about it, we called it a true hidden paradise in the Philippines, with white-sand beaches, clear water and a relaxed pace. That still holds, so we have rebuilt this guide with the practical details a family needs: how to get there from Cebu City, where to base yourself, what to do, and when to go.</p>
+<p>Bantayan was the quiet part of a family trip through the Philippines. We stayed two nights at Kota Beach in Santa Fe, between the big resorts of Cebu and the next island. This guide has <a href="#our-stay">what we did there</a> and the practical part: how to get there, what it costs now, where to stay and when to go.</p>
+<p>Bantayan Island is the kind of place where the main activity is slowing down. Flat roads, coconut trees, white sand and seafood. That's most of it, and that's the point.</p>
 <h2 class="post-h2">▶️ Watch the Video</h2>
 <div class="video-embed"><iframe src="https://www.youtube.com/embed/H3H60rcNRzE" title="Uncovering the Secrets of Bantayan Island - A True Philippine Paradise" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <p class="video-direct-link">Trouble with the embed? <a href="https://www.youtube.com/watch?v=H3H60rcNRzE" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a></p>
+<h2 class="post-h2" id="our-stay">Our Two Nights at Kota Beach</h2>
+<p>We came here after three resorts in a row in Cebu. We flew from San Francisco through Korea, rested in Cebu City, stayed at Shangri-La and Plantation Bay, and then took the long way north to Bantayan.</p>
+<p>The island was stunning. White sand, turquoise water, and days with nothing on the list except going around the island and trying the local food. They have a lot of seafood there, and it was so good.</p>
+<figure class="post-photo"><img src="../assets/blog-images/long-videos/bantayan-beach-cabana.jpg" alt="An open wooden cabana on a wide white sand beach on Bantayan Island, with palm trees and blue sky" width="1600" height="900" loading="lazy" decoding="async"><figcaption>White sand and a cabana on Bantayan. Away from the trees there's no shade, so bring a hat.</figcaption></figure>
+<p>A few things to know before you book Kota Beach:</p>
+<ul class="post-list">
+<li><strong>You go for the beach.</strong> There's a sandbar right in front and no pool, according to <a href="https://oyster.com/cebu/hotels/kota-beach-resort" target="_blank" rel="noopener noreferrer">Oyster's hotel review</a>.</li>
+<li><strong>Bring cash.</strong> The same review says the resort doesn't take credit cards. Ask before you go, and take out pesos in Cebu City.</li>
+<li><strong>Pick air conditioning.</strong> The cheapest rooms only have fans, and the review says they get hot.</li>
+<li><strong>Two nights is the minimum.</strong> The trip up takes most of a day, so one night isn't worth it.</li>
+</ul>
+<div class="video-embed"><iframe src="https://www.youtube.com/embed/ywN7BCsNWNE?start=86" title="Our Philippines trip: Cebu, Bantayan and Camiguin" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="video-direct-link">The whole trip in three minutes. It starts at Bantayan, and <a href="https://youtu.be/ywN7BCsNWNE" target="_blank" rel="noopener noreferrer">the full video</a> also has Cebu and Camiguin.</p>
+
 <h2 class="post-h2">Where Is Bantayan Island, Cebu?</h2>
 <p>Bantayan Island sits in the Visayan Sea, west of the northern end of Cebu Island, and belongs to Cebu province. According to its <a href="https://wikiwand.com/en/Bantayan_Island" target="_blank" rel="noopener noreferrer">encyclopedia entry</a>, the island covers about 109 square kilometers (roughly 16 km long and 11 km wide) and is split into three towns:</p>
 <ul class="post-list">
@@ -399,12 +431,27 @@
 </ul>
 <p>Most of the island is below 10 meters in elevation, so expect flat roads, palm groves and easy biking or tricycle rides rather than hills and viewpoints.</p>
 <h2 class="post-h2">How to Get to Bantayan Island from Cebu City</h2>
-<p>There is no direct route from Cebu City, so the trip has two legs: overland to Hagnaya Port in San Remigio, then a ferry across to Santa Fe.</p>
-<ol class="post-list">
-<li><strong>Cebu City to Hagnaya Port.</strong> Ceres Liner buses leave from the Cebu North Bus Terminal and run to Hagnaya, a trip that route planners such as <a href="https://www.rome2rio.com/s/Cebu-North-Bus-Terminal/Hagnaya" target="_blank" rel="noopener noreferrer">Rome2rio</a> put at about 3 hours. Families with lots of luggage often hire a private van or car instead, which can be more comfortable with kids.</li>
-<li><strong>Hagnaya to Santa Fe by ferry.</strong> Super Shuttle Ferry runs daily crossings that take about 1 hour 30 minutes, and Island Shipping Corporation also serves the route, according to the fare listings on <a href="https://pamasahe.com/routes/hagnaya-santa-fe-super-shuttle-ferry-schedule-fares" target="_blank" rel="noopener noreferrer">Pamasahe</a>. Schedules and fares change, so confirm with the operator or at the port the day before.</li>
-<li><strong>Santa Fe to your stay.</strong> Tricycles and habal-habal (motorbike taxis) wait at the pier. Bantayan town has no public bus service, so jeepneys and tricycles are how locals get around.</li>
-</ol>
+<p>There is no direct boat from Cebu City that most people use, so the trip has two legs: a bus to Hagnaya Port, then a ferry to Santa Fe. Give it 5 to 8 hours, door to door.</p>
+<div class="day-table-wrap">
+<table class="day-table">
+  <thead><tr><th>Leg</th><th>Time</th><th>Cost per person</th></tr></thead>
+  <tbody>
+    <tr><td data-l="Leg"><strong>Ceres bus</strong>, Cebu to Hagnaya</td><td data-l="Time">3 to 5 hours</td><td data-l="Cost">about ₱300 with air conditioning, ₱245 without</td></tr>
+    <tr><td data-l="Leg"><strong>Ferry</strong>, Hagnaya to Santa Fe</td><td data-l="Time">1 to 1.5 hours</td><td data-l="Cost">₱380 (Island Shipping) or ₱392 (Super Shuttle)</td></tr>
+    <tr><td data-l="Leg"><strong>Port and island fees</strong></td><td data-l="Time">paid at the piers</td><td data-l="Cost">about ₱25 at Hagnaya, ₱30 in Santa Fe</td></tr>
+    <tr><td data-l="Leg"><strong>Private car instead of the bus</strong></td><td data-l="Time">faster with kids</td><td data-l="Cost">about ₱2,000 to ₱4,450 for the whole car</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Checked December 29, 2026, with <a href="https://bantayan.org/getting-here/" target="_blank" rel="noopener noreferrer">Bantayan.org</a> and <a href="https://jontotheworld.com/cebu-to-bantayan-island-guide/" target="_blank" rel="noopener noreferrer">Jon to the World</a>. Fares move, so bring extra.</p>
+<div class="tip-box"><div class="tip-label">📍 WHAT CHANGED LATELY</div><ul>
+<li><strong>New bus terminal:</strong> from January 3, 2027, the northern Ceres buses leave from Ayala Malls Gatewalk in Mandaue, not from Cebu North Bus Terminal.</li>
+<li><strong>There's a bus that goes all the way:</strong> the through bus rides the ferry with you, about ₱350 to Santa Fe plus your ferry ticket. Fewer times to carry the bags.</li>
+<li><strong>Read the bus sign:</strong> it should say Hagnaya Port. A bus that only says Bogo may not go to the pier.</li>
+<li><strong>High tide can stop loading:</strong> since March 2026, Hagnaya stops loading at some high tides. Look up the tide and leave one or two extra hours.</li>
+<li><strong>Last ferry:</strong> guides list it between 4:30 and 5:30 PM. Be out of Cebu City by mid-morning.</li>
+</ul></div>
+<p>At the Santa Fe pier, tricycles and motorbike taxis wait for the boat. Bantayan town has no public bus, so that's how everybody gets around.</p>
 <p>One honest note on ferries: the <a href="https://travel.state.gov/content/passports/en/country/philippines.html" target="_blank" rel="noopener noreferrer">U.S. State Department</a> says embassy staff are advised to avoid inter-island ferries unless there is no alternative, because of past accidents. There is no airport option most travelers can use for Bantayan, so if you go, pick a reputable operator, skip crossings in rough weather, and make sure everyone knows where the life jackets are.</p>
 <div class="tip-box"><div class="tip-label">📍 GETTING THERE CHECKLIST</div><ul>
 <li><strong>Start early:</strong> Leave Cebu City in the morning so you are not crossing late in the day.</li>
@@ -445,7 +492,7 @@
 <p>Bantayan pairs well with a few nights near the airport on Mactan Island before your flight home. Read our review of <a href="/posts/experience-luxury-serenity-shangri-la-hotel-mactan-cebu">Shangri-La Mactan, Cebu</a>, and see our overview of the <a href="/posts/discovering-beauty-philippines-guide-asia">best places in the Philippines</a> for other islands to add to the trip.</p>
 <h2 class="post-h2">Frequently Asked Questions</h2>
 <h3 class="post-h3">How long does it take to get to Bantayan Island from Cebu City?</h3>
-<p>Plan on most of a day: about 3 hours by bus to Hagnaya Port, plus waiting time and a ferry of about 1.5 hours to Santa Fe.</p>
+<p>Plan on most of a day: about 3 to 5 hours by bus to Hagnaya Port, plus waiting time and a ferry of about 1 to 1.5 hours to Santa Fe.</p>
 <h3 class="post-h3">Which town should we stay in on Bantayan Island?</h3>
 <p>Santa Fe is the easiest base for first-timers. It has the ferry pier, most resorts and the best-known beaches. Bantayan town is better for history and local life.</p>
 <h3 class="post-h3">Is Bantayan Island good for kids?</h3>
@@ -454,7 +501,7 @@
 <p>During Holy Week and major holidays, yes. Rooms and ferry seats fill up fast. At other times you have more flexibility, but booking the first night is still wise.</p>
 <div class="subscribe-cta"><h3>Watch more family trips</h3><p>Subscribe on YouTube for California and family travel videos every week.</p><a class="subscribe-btn" href="https://www.youtube.com/@TravelingCalifornian?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe on YouTube →</a></div>
 <p>Bantayan is not about packed itineraries. It is about white sand, warm water and long, easy afternoons. If you have been, tell us your favorite beach in the comments on the video.</p>
-<p>— <em>Sid</em></p>
+<p><em>Sid</em></p>
       </div>
 
       <!-- Bottom nav -->
