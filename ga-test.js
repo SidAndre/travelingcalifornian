@@ -9,7 +9,7 @@
 
   function list(url, body) {
     url = String(url);
-    if (!/\/g\/collect/.test(url)) return;
+    if (!/\/g\/collect/.test(url)) return false;
     var shared = new URL(url, location.href).searchParams;
     (body ? String(body).split('\n') : ['']).forEach(function (line) {
       var p = new URLSearchParams(line);
@@ -19,23 +19,23 @@
       [shared, p].forEach(function (q) {
         q.forEach(function (v, k) { if (/^epn?\./.test(k)) out.push('  ' + k.replace(/^epn?\./, '') + ': ' + v); });
       });
-      var to = new URL(url, location.href).hostname === location.hostname ? 'kept here' : 'SENT TO ' + url.split('?')[0];
-      box.textContent += '\n' + name + ' [' + to + '] ' + shared.get('dl') + '\n' + out.join('\n') + '\n';
+      box.textContent += '\n' + name + ' on ' + shared.get('dl') + '\n' + out.join('\n') + '\n';
       box.scrollTop = box.scrollHeight;
     });
+    return true;
   }
 
+  /* Catch each hit and drop it, so a test never reaches Google */
   var realFetch = window.fetch;
   window.fetch = function (input, init) {
-    list(input && input.url || input, init && init.body);
+    if (list(input && input.url || input, init && init.body)) return Promise.resolve(new Response(null, { status: 204 }));
     return realFetch.apply(this, arguments);
   };
   var realBeacon = navigator.sendBeacon;
   navigator.sendBeacon = function (url, body) {
-    list(url, body);
-    return realBeacon.call(navigator, url, body);
+    return list(url, body) || realBeacon.call(navigator, url, body);
   };
   var realOpen = XMLHttpRequest.prototype.open, realSend = XMLHttpRequest.prototype.send;
   XMLHttpRequest.prototype.open = function (m, url) { this._gaUrl = url; return realOpen.apply(this, arguments); };
-  XMLHttpRequest.prototype.send = function (body) { list(this._gaUrl, body); return realSend.apply(this, arguments); };
+  XMLHttpRequest.prototype.send = function (body) { if (!list(this._gaUrl, body)) return realSend.apply(this, arguments); };
 })();

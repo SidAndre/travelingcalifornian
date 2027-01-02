@@ -16,6 +16,7 @@
 
   var YT_HOST = /^(www\.|m\.)?(youtube\.com|youtube-nocookie\.com|youtu\.be)$/i;
   var live = /^(www\.)?travelingcalifornian\.com$/i.test(location.hostname);
+  var here = document.currentScript && document.currentScript.src || location.origin + '/ga.js';
   var testing = !live && /[?&]ga_test=1(&|$)/.test(location.search);
 
   /* YouTube only credits the site as a traffic source when it can see the site's name,
@@ -126,10 +127,10 @@
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
   if (testing) {
-    /* Google's real code runs, but every hit goes to this preview instead of Google */
+    /* Google's real code runs, but every hit is caught on this page by ga-test.js */
     window.gtag('config', GA_ID, { server_container_url: location.origin + '/ga-test' });
     var t = document.createElement('script');
-    t.src = '/ga-test.js';
+    t.src = new URL('ga-test.js', here).href;
     document.head.appendChild(t);
   } else {
     window.gtag('config', GA_ID);
