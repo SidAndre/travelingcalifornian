@@ -81,6 +81,7 @@
     var u = youtubeUrl(f.src);
     if (!u || u.pathname.indexOf('/embed/') !== 0 || u.searchParams.get('enablejsapi') === '1') return;
     if (document.activeElement === f) return; /* already in use: don't restart it */
+    f.setAttribute('data-video-title', f.title); /* YouTube's player overwrites the title later */
     u.searchParams.set('enablejsapi', '1');
     u.searchParams.set('origin', location.origin);
     f.src = u.href;
@@ -100,8 +101,8 @@
     if (!id) return /sub_confirmation=1/.test(a.href) ? 'Subscribe link' : 'Channel page';
     var h = a.querySelector('h1,h2,h3,h4');
     if (h) return clean(h.textContent);
-    var player = document.querySelector('iframe[src*="/embed/' + id + '"][title]');
-    return clean(player ? player.title : a.textContent) || id;
+    var player = document.querySelector('iframe[src*="/embed/' + id + '"]');
+    return clean(player && (player.getAttribute('data-video-title') || player.title) || a.textContent) || id;
   }
   function onClick(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
