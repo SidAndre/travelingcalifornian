@@ -126,17 +126,17 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
-  if (testing) {
-    /* Google's real code runs, but every hit is caught on this page by ga-test.js */
-    window.gtag('config', GA_ID, { server_container_url: location.origin + '/ga-test' });
-    var t = document.createElement('script');
-    t.src = new URL('ga-test.js', here).href;
-    document.head.appendChild(t);
-  } else {
-    window.gtag('config', GA_ID);
+  window.gtag('config', GA_ID);
+
+  function load(src, then) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    if (then) s.onload = then;
+    document.head.appendChild(s);
   }
-  var s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-  document.head.appendChild(s);
+  function loadGoogle() { load('https://www.googletagmanager.com/gtag/js?id=' + GA_ID); }
+  /* In a test, ga-test.js is in place first and catches every hit on the page */
+  if (testing) load(new URL('ga-test.js', here).href, loadGoogle);
+  else loadGoogle();
 })();
